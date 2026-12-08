@@ -13,12 +13,8 @@ em{
     font-size: 20px;
 }
 div{
-    padding: 20px 10px;
-    margin: 20px 10px 30px;
-    border: 1px solid red;
 
-}
-div{
+
     padding: 20px 10px;
     margin: 20px 10px 30px;
     border: 1px solid black;
@@ -30,4 +26,40 @@ p{
 }
 h1{
     color:blueviolet;
+}
+.product-container{
+    border:2px solid grey;
+    padding: 10px;
+    width: 650px;
+}
+h1{
+    font-size: 30px;
+    color:black
+}
+.product{
+    display: inline-block;
+    background-color: lightgreen;
+    padding: 15px;
+    margin: 10px;
+    width: 400px;
+    height: 450px;
+    text-align: center;
+    box-sizing: border-box;
+}
+.book{
+    background-color: rgb(32, 94, 32);
+}
+.headphones{
+    background-color: pink;
+}
+.watch{
+    background-color: lightblue;
+}
+h2{
+    font-size: 20px;
+    margin-top: 10px;
+}
+p{
+    font-size: 20px;
+    margin-top: 30px;
 }
