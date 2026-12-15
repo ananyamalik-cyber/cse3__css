@@ -1,0 +1,16 @@
+.container{
+    display: flex;
+    height: 400px;
+    width: 900px;
+    border: 1px solid black;
+    justify-content: space-between;
+
+}
+.item{
+    height:100px;
+    width:100px;
+    background-color: aqua;
+    text-align: center;
+    border: 1px solid red;
+
+}
